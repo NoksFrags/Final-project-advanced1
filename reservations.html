@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+  <meta charset=UTF-8>
+  <meta name=viewport content=width=device-width, initial-scale=1.0>
+  <title>El Mexicano - Reservations</title>
+  <link rel=stylesheet href=styles.css>
+</head>
+<body>
+
+  <header>
+    <div class=container nav>
+      <div class=logo>El <span>Mexicano</span></div>
+      <ul>
+        <li><a href=index.html>Home</a></li>
+        <li><a href=menu.html>Menu</a></li>
+        <li><a href=about.html>About</a></li>
+        <li><a href=reservations.html class=active>Reservations</a></li>
+        <li><a href=contact.html>Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class=page-header>
+    <h1>Reserva Tu Mesa</h1>
+    <p>Book a table for tonight, this weekend, or any day up to a month ahead.</p>
+  </div>
+
+  <section>
+    <div class=container>
+      <form class=form onsubmit=alert ( Gracias! Your reservation request has been received. We will email you to confirm.) ; return false;>
+        
+        <label for=name>Full Name</label>
+        <input type=text id=name required placeholder=Your name>
+
+        <label for=email>Email</label>
+        <input type=email id=email required placeholder=you@example.com>
+
+        <label for=phone>Phone Number</label>
+        <input type=tel id=phone placeholder=+1 (000) 000 0000>
+
+        <label for=date>Date</label>
+        <input type=date id=date required>
+
+        <label for=time>Time</label>
+        <select id=time required>
+          <option value=>Choose a time</option>
+          <option>5:30 PM</option>
+          <option>6:00 PM</option>
+          <option>6:30 PM</option>
+          <option>7:00 PM</option>
+          <option>7:30 PM</option>
+          <option>8:00 PM</option>
+          <option>8:30 PM</option>
+          <option>9:00 PM</option>
+        </select>
+
+        <label for=guests>Number of Guests</label>
+        <select id=guests required>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+          <option>6</option>
+          <option>7</option>
+          <option>8</option>
+        </select>
+
+        <label for=notes>Special Requests</label>
+        <textarea id=notes placeholder=Allergies, birthdays, anniversaries - tell us everything!></textarea>
+
+        <button type=submit class=btn>Request Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 <span>El Mexicano</span> &middot; 12 Marlow Lane &middot; ¡Buen provecho!</p>
+  </footer>
+
+</body>
+</html>

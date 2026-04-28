@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+  <meta charset=UTF-8>
+  <meta name=viewport content=width=device-width, initial-scale=1.0>
+  <title>El Mexicano - Contact</title>
+  <link rel=stylesheet href=styles.css>
+</head>
+<body>
+
+  <header>
+    <div class=container nav>
+      <div class=logo>El <span>Mexicano</span></div>
+      <ul>
+        <li><a href=index.html>Home</a></li>
+        <li><a href=menu.html>Menu</a></li>
+        <li><a href=about.html>About</a></li>
+        <li><a href=reservations.html>Reservations</a></li>
+        <li><a href=contact.html class=active>Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class=page-header>
+    <h1>Contáctanos</h1>
+    <p>We'd love to hear from you.</p>
+  </div>
+
+  <section>
+    <div class=container>
+
+      <form class=form onsubmit=alert ( Gracias! Your message has been sent.); return false;>
+        
+        <label for=name>Your Name</label>
+        <input type=text id=name required placeholder=Your name>
+
+        <label for=email>Your Email</label>
+        <input type=email id=email required placeholder=you@example.com>
+
+        <label for=subject>Subject</label>
+        <input type=text id=subject placeholder=Whats it about?>
+
+        <label for=message>Message</label>
+        <textarea id=message required placeholder=Write your message here...></textarea>
+
+        <button type=submit class=btn>Send Message</button>
+      </form>
+
+      <div class=contact-info>
+        <div>
+          <h4>Address</h4>
+          <p>12 Marlow Lane<br>Old Quarter, City</p>
+        </div>
+        <div>
+          <h4>Phone</h4>
+          <p>+1 (000) 000 0000<br>hola@elmexicano.com</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Tue - Sun<br>11:30 AM - 11:00 PM</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 <span>El Mexicano</span> &middot; 12 Marlow Lane &middot; ¡Buen provecho!</p>
+  </footer>
+
+</body>
+</html>
